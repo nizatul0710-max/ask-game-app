@@ -59,4 +59,5 @@ if all(s == "✅" for s in st.session_state.status):
     st.balloons()
     st.success("🎉 Semua peserta telah Complete! Sistem berjaya ✅")
 else:
+
     st.info("Masih ada peserta yang belum Complete.")
